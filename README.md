@@ -49,8 +49,6 @@ cc -Wall -Wextra -Werror -D BUFFER_SIZE=4 \
 get_next_line.c get_next_line_utils.c main.c -o gnl
 ```
 
-**Note:** The current `get_next_line.c` contains a testing `main()` function. For the 42 submission, remove this testing function and put your test code in a separate `main.c` file.
-
 You can change the buffer size during compilation:
 
 ```bash
@@ -121,11 +119,11 @@ The reading process is divided into three main steps:
 - Include the newline character if it exists.
 - If there is no newline, return the remaining content when EOF is reached.
 
-**3. Cleaning the buffer — `clean_buf()`**
+**3. Cleaning the string — `clean_str()`**
 
 - Find the position of the first newline.
 - Extract the remaining characters after that newline.
-- Free the old buffer.
+- Free the old string.
 - Keep the remaining content for the next function call.
 
 ### Algorithm flow
@@ -197,11 +195,12 @@ The current implementation defines:
 
 The following resources were useful for understanding the concepts behind this project:
 
-- [42 Get Next Line Subject](https://github.com/42School/42cursus)
+- [1337 Get Next Line Subject](https://cdn.intra.42.fr/pdf/pdf/225104/en.subject.pdf)
 - [Linux read() manual](https://man7.org/linux/man-pages/man2/read.2.html)
 - [Linux open() manual](https://man7.org/linux/man-pages/man2/open.2.html)
 - [Linux close() manual](https://man7.org/linux/man-pages/man2/close.2.html)
 - [GNU C Library Documentation](https://www.gnu.org/software/libc/manual/)
+- [Youtube Video](https://youtu.be/crd2hgzBVTo?si=NCAPspdH7ysFEWC5)
 
 ### AI Usage
 
@@ -212,14 +211,5 @@ They were used for:
 - Understanding the requirements and objectives of Get Next Line.
 - Explaining static variables, file descriptors, and the `read()` function.
 - Understanding dynamic memory allocation and memory management.
-- Discussing edge cases, including EOF and the last line without a newline.
-- Helping identify potential bugs and understand how to test the implementation.
-- Assisting with the organization and documentation of this README.
 
 AI was used as a learning aid. Understanding, reviewing, and validating the implementation remains the responsibility of the student.
-
----
-
-**Author:** yobelkha  
-**School:** 1337 / 42 Network  
-**Project:** get_next_line

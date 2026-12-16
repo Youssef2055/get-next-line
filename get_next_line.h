@@ -6,7 +6,7 @@
 /*   By: yobelkha <yobelkha@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/06 23:03:57 by yobelkha          #+#    #+#             */
-/*   Updated: 2026/12/06 23:04:06 by yobelkha         ###   ########.fr       */
+/*   Updated: 2026/12/16 00:14:58 by yobelkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@
 # include <unistd.h>
 
 # ifndef BUFFER_SIZE
-#  define BUFFER_SIZE 4
+#  define BUFFER_SIZE 42
 # endif
 
 char	*get_next_line(int fd);

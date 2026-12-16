@@ -6,7 +6,7 @@
 /*   By: yobelkha <yobelkha@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 17:12:12 by yobelkha          #+#    #+#             */
-/*   Updated: 2026/12/06 23:04:26 by yobelkha         ###   ########.fr       */
+/*   Updated: 2026/12/16 00:15:17 by yobelkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -108,13 +108,3 @@ char	*ft_substr(const char *s, unsigned int start, size_t len)
 	str[i] = '\0';
 	return (str);
 }
-
-// int main(void)line
-// {
-// 	char *s;
-// 	s = "hello youssef";
-// 	char c = '\n';
-// 	char *re;
-// 	re = ft_strchr(s, c);
-// 	printf("the result is : %s", re);
-// }
